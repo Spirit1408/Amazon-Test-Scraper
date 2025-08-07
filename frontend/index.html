@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon Product Scraper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">
+          <span class="logo-icon">🛒</span>
+          Amazon Scraper
+        </h1>
+        <p class="subtitle">Search for Amazon products from the first page of results</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div class="container">
+        <!-- Search Section -->
+        <section class="search-section">
+          <div class="search-card">
+            <h2>Search for products</h2>
+            <form id="search-form" class="search-form">
+              <div class="input-group">
+                <input 
+                  type="text" 
+                  id="keyword-input" 
+                  placeholder="Enter a keyword for search"
+                  required 
+                  autocomplete="off"
+                />
+                <button type="submit" id="search-btn" class="search-btn">
+                  <span class="btn-text">Find products</span>
+                  <span class="btn-loading" style="display: none;">
+                    <span class="spinner"></span>
+                    Searching...
+                  </span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Status Section -->
+        <section id="status-section" class="status-section" style="display: none;">
+          <div class="status-card">
+            <div id="status-content"></div>
+          </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results-section" class="results-section" style="display: none;">
+          <div class="results-header">
+            <h2 id="results-title">Search results</h2>
+            <div id="results-stats" class="results-stats"></div>
+          </div>
+          <div id="products-grid" class="products-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 Amazon Scraper. Created for educational purposes.</p>
+        <p class="disclaimer">
+          ⚠️ Use responsibly. Observe <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=508088&ref_=footer_cou" target="_blank">Amazon Terms of Service</a>.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
